@@ -1,0 +1,4 @@
+interface:
+  display_name: "Education Curriculum Design"
+  short_description: "Create lesson plans, rubrics, assessments, differentiated practice, and curriculum maps."
+  default_prompt: "Use this skill to design aligned educational materials with measurable objectives and teacher review notes."

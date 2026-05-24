@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trade Docs Logistics"
+  short_description: "Prepare and review international trade documents and logistics handoff materials."
+  default_prompt: "Use this skill to draft trade documents from provided shipment facts and flag broker, legal, or customs review needs."

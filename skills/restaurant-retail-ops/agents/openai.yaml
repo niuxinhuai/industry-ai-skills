@@ -1,0 +1,4 @@
+interface:
+  display_name: "Restaurant Retail Ops"
+  short_description: "Support menu, inventory, checklist, scheduling, promotion, review, and daily store workflows."
+  default_prompt: "Use this skill to create concise frontline operations artifacts for restaurant and retail managers."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Real Estate Property Ops"
+  short_description: "Draft lease summaries, maintenance triage, tenant notices, owner updates, and property SOPs."
+  default_prompt: "Use this skill to create property operations artifacts while flagging broker, legal, tax, and safety review boundaries."

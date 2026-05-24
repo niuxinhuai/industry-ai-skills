@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manufacturing Quality Engineering"
+  short_description: "Draft and review 8D, FMEA, control plan, PPAP, and factory quality artifacts."
+  default_prompt: "Use this skill to structure manufacturing quality evidence, draft the requested artifact, and clearly flag missing facts or review risks."

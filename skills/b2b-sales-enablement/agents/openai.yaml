@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B Sales Enablement"
+  short_description: "Prepare account briefs, discovery plans, demos, battlecards, RFP outlines, and follow-ups."
+  default_prompt: "Use this skill to produce buyer-centered sales materials with explicit assumptions and validation needs."

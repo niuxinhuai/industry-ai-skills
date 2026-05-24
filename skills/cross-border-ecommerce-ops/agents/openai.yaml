@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-Border Ecommerce Ops"
+  short_description: "Optimize marketplace listings, reviews, localization, returns, and promotion workflows."
+  default_prompt: "Use this skill to create marketplace-ready ecommerce operations artifacts from verified product and channel facts."
