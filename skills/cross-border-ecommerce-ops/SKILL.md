@@ -33,4 +33,4 @@ description: Cross-border ecommerce operations for Amazon, Shopify, TikTok Shop,
 
 ## References
 
-Load `references/templates.md` for listing, review-mining, return-analysis, and campaign templates.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

@@ -34,4 +34,4 @@ description: Manufacturing quality engineering workflows for 8D reports, A3 prob
 
 ## References
 
-Load `references/templates.md` when the task needs a reusable form, checklist, or example output structure.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

@@ -33,4 +33,4 @@ description: International trade documentation and logistics workflow support fo
 
 ## References
 
-Load `references/templates.md` for reusable document structures and consistency checks.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

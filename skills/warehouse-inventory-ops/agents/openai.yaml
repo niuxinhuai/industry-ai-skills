@@ -1,0 +1,4 @@
+interface:
+  display_name: "Warehouse Inventory Ops"
+  short_description: "Review cycle counts, discrepancies, replenishment, pick-pack errors, and warehouse SOPs."
+  default_prompt: "Use this skill to organize warehouse data into practical inventory and fulfillment operations artifacts."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HR People Ops"
+  short_description: "Create job descriptions, interview scorecards, onboarding plans, and feedback drafts."
+  default_prompt: "Use this skill to draft inclusive people-operations artifacts with privacy and employment-review boundaries."

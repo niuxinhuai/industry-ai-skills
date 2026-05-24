@@ -1,0 +1,4 @@
+interface:
+  display_name: "Finance Ops Controller"
+  short_description: "Support AP, AR, close, variance commentary, expense review, and finance reporting."
+  default_prompt: "Use this skill to structure finance operations artifacts from provided numbers and flag accounting or tax review needs."

@@ -34,4 +34,4 @@ description: SaaS compliance readiness workflows for SOC 2, ISO 27001, GDPR, ven
 
 ## References
 
-Load `references/templates.md` for questionnaire, control matrix, risk register, and evidence templates.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

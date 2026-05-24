@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hospitality Hotel Ops"
+  short_description: "Draft guest messages, complaint replies, housekeeping checks, and shift handovers."
+  default_prompt: "Use this skill to produce warm guest-facing and precise internal hospitality operations artifacts."

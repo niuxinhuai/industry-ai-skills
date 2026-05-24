@@ -1,0 +1,4 @@
+interface:
+  display_name: "Customer Support Quality"
+  short_description: "Triage tickets, score QA, draft macros, summarize escalations, and review SLA issues."
+  default_prompt: "Use this skill to turn support interactions into clear customer-visible and internal support artifacts."

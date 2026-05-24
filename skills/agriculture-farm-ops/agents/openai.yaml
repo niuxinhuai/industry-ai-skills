@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agriculture Farm Ops"
+  short_description: "Create crop plans, field logs, input records, harvest plans, and farm task checklists."
+  default_prompt: "Use this skill to structure farm operations records and flag agronomy, safety, or regulatory review needs."

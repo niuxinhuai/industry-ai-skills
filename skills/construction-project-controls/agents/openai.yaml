@@ -1,0 +1,4 @@
+interface:
+  display_name: "Construction Project Controls"
+  short_description: "Draft RFIs, change summaries, daily reports, punch lists, and schedule risk logs."
+  default_prompt: "Use this skill to organize construction project facts into review-ready field and project-control artifacts."

@@ -35,4 +35,4 @@ description: B2B sales enablement workflows for discovery briefs, account resear
 
 ## References
 
-Load `references/templates.md` for account, demo, battlecard, RFP, and email templates.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

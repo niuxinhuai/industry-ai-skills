@@ -34,4 +34,4 @@ description: Education and instructional design workflows for lesson plans, unit
 
 ## References
 
-Load `references/templates.md` for lesson, rubric, assessment, and differentiation templates.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

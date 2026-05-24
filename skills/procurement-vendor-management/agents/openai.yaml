@@ -1,0 +1,4 @@
+interface:
+  display_name: "Procurement Vendor Management"
+  short_description: "Prepare RFQs, bid comparisons, vendor scorecards, and sourcing recommendations."
+  default_prompt: "Use this skill to compare supplier information, structure procurement decisions, and flag missing approvals or risks."

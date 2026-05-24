@@ -35,4 +35,4 @@ description: Real estate and property operations workflows for lease summaries, 
 
 ## References
 
-Load `references/templates.md` for lease, maintenance, notice, and owner-update templates.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

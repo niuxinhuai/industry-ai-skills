@@ -35,4 +35,4 @@ description: Restaurant, cafe, bar, and retail store operations workflows for me
 
 ## References
 
-Load `references/templates.md` for menu, inventory, checklist, handover, and customer-response templates.
+Load `references/templates.md` for English templates or `references/templates.zh-CN.md` for Chinese templates.

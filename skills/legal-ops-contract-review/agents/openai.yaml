@@ -1,0 +1,4 @@
+interface:
+  display_name: "Legal Ops Contract Review"
+  short_description: "Summarize contracts, build clause matrices, issue lists, approval packets, and obligation trackers."
+  default_prompt: "Use this skill to organize contract information for business and counsel review without giving legal advice."

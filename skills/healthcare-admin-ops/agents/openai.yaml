@@ -1,0 +1,4 @@
+interface:
+  display_name: "Healthcare Admin Ops"
+  short_description: "Prepare clinic admin messages, intake checklists, insurance packets, and handoff notes."
+  default_prompt: "Use this skill for non-clinical healthcare administration artifacts and flag medical or privacy review needs."
